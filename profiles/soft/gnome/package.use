@@ -118,4 +118,5 @@ app-emulation/qemu						smartcard
 
 x11-wm/mutter							-sysprof
 
+=app-office/libreoffice-26*					-gtk4
 
