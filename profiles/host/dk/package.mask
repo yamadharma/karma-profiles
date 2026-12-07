@@ -1,4 +1,4 @@
-# For openafs
+## due net-fs/openafs
 >=sys-kernel/gentoo-sources-7.3
 >=sys-kernel/linux-headers-7.3
 
